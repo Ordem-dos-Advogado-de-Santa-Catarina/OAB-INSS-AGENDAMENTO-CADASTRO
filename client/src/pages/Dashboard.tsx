@@ -415,7 +415,6 @@ export default function Dashboard() {
                 <SelectContent>
                   <SelectItem value="Atendimento Geral">Atendimento Geral</SelectItem>
                   <SelectItem value="Renovação de Inscrição">Renovação de Inscrição</SelectItem>
-                  <SelectItem value="Problemas com Senha">Problemas com Senha</SelectItem>
                   <SelectItem value="Consulta de Dados">Consulta de Dados</SelectItem>
                   <SelectItem value="Outros">Outros</SelectItem>
                 </SelectContent>
